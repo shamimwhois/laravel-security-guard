@@ -1,0 +1,21 @@
+{
+  "name": "laravel-security-guard",
+  "displayName": "Laravel Security Guard",
+  "version": "1.0.0",
+  "description": "End-to-end Laravel & PHP security guard plugin covering 19 critical vulnerability classes: SQLi, XSS, CSRF, Broken Access Control/IDOR, SSRF, Path Traversal, Command Injection, Mass Assignment, Open Redirect, Leaked Secrets, CVEs, Debug Mode/Asset Exposure, Broken Auth, Insecure Deserialization, XXE, SSTI, Clickjacking, CORS Misconfiguration, and HTTP Request Smuggling — with static scanner, active PreToolUse hook, auditor agent, and Pest 3 security tests.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Shamim",
+    "url": "https://github.com/shamimwhois"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shamimwhois/laravel-security-guard"
+  },
+  "homepage": "https://github.com/shamimwhois/laravel-security-guard#readme",
+  "suggestedPrompts": [
+    "Run a full 19-point Laravel Security Guard audit on this project and prioritize findings by severity",
+    "Harden this Laravel app against SQLi, XSS, CSRF, IDOR, SSRF, Mass Assignment, and Clickjacking",
+    "Generate a Pest 3 security regression and architecture test suite for my Laravel endpoints"
+  ]
+}
